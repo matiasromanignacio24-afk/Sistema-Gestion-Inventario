@@ -1,0 +1,11 @@
+.env
+.env.*
+!.env.example
+.env-reset-*
+*.log
+*.exe
+*.test
+coverage.out
+.DS_Store
+Thumbs.db
+.vscode/
